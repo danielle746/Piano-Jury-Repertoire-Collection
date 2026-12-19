@@ -1,0 +1,871 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4/"
+     xml:base="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:untitled-ontology-4="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#belongsToCollection -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#belongsToCollection">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#includesScore"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#composed -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#composed">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasComposer"/>
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Person"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasComposer -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasComposer">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Person"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasInstrument -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasInstrument">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#isInstrumentOf"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasJuryCategory -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasJuryCategory">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#isJuryCategoryOf"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasMusicalPeriod -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasMusicalPeriod">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#isPeriodOf"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasScore -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasScore">
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#representsWork"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#includesScore -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#includesScore">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano_Jury_Repertoire_Collection"/>
+        <rdfs:range rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#isInstrumentOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#isInstrumentOf"/>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#isJuryCategoryOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#isJuryCategoryOf"/>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#isPeriodOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#isPeriodOf"/>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#representsWork -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#representsWork"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasBirthYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasBirthYear">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasCompositionYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasCompositionYear">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasDeathYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasDeathYear">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasDifficultyLevel -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasDifficultyLevel">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasDuration -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasDuration">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasEditionName -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasEditionName">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasFormat -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasFormat">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasKey -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasKey">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasOpusNumber -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasOpusNumber">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasPageCount -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasPageCount">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasPublicationYear -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasPublicationYear">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasTitle -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasTitle">
+        <rdfs:domain rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Arranger -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Arranger">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Digital_Score -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Digital_Score">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Edited_Edition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Edited_Edition">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Editor -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Editor">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Etude -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Etude">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Fugue -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Fugue">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Instrument -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Instrument">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano_Jury_Repertoire_Collection"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Jury_Category -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Jury_Category">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano_Jury_Repertoire_Collection"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano_Jury_Repertoire_Collection"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#representsWork"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Period -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Period">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano_Jury_Repertoire_Collection"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano_Jury_Repertoire_Collection"/>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasComposer"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Person"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasInstrument"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Instrument"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasJuryCategory"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Jury_Category"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#hasMusicalPeriod"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Period"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Other_Instruments -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Other_Instruments">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Instrument"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Performer -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Performer">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Person"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Person -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Person">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano_Jury_Repertoire_Collection"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano_Jury_Repertoire_Collection -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano_Jury_Repertoire_Collection">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#includesScore"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Prelude -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Prelude">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Printed_Score -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Printed_Score">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic_Piece -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic_Piece">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Score_Records -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Score_Records">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Sonata -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Sonata">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Urtext_Edition -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Urtext_Edition">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Music_Score"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern/Contemporary_Piece -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern/Contemporary_Piece">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Work"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer"/>
+        <untitled-ontology-4:hasMusicalPeriod rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern"/>
+        <untitled-ontology-4:hasBirthYear xml:lang="en">1685</untitled-ontology-4:hasBirthYear>
+        <untitled-ontology-4:hasDeathYear xml:lang="en">1750</untitled-ontology-4:hasDeathYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach_Fugue_BWV_846 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach_Fugue_BWV_846">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Fugue"/>
+        <untitled-ontology-4:hasComposer rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach"/>
+        <untitled-ontology-4:hasInstrument rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano"/>
+        <untitled-ontology-4:hasJuryCategory rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Preludes_And_Fugues"/>
+        <untitled-ontology-4:hasMusicalPeriod rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Baroque"/>
+        <untitled-ontology-4:hasDifficultyLevel xml:lang="en">Advanced</untitled-ontology-4:hasDifficultyLevel>
+        <untitled-ontology-4:hasDuration xml:lang="en">3-4 minutes</untitled-ontology-4:hasDuration>
+        <untitled-ontology-4:hasKey xml:lang="en">C major</untitled-ontology-4:hasKey>
+        <untitled-ontology-4:hasOpusNumber xml:lang="en">BWV 846</untitled-ontology-4:hasOpusNumber>
+        <untitled-ontology-4:hasTitle xml:lang="en">Fugue in C major</untitled-ontology-4:hasTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach_Prelude_BWV_846 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach_Prelude_BWV_846">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Prelude"/>
+        <untitled-ontology-4:hasComposer rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach"/>
+        <untitled-ontology-4:hasInstrument rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano"/>
+        <untitled-ontology-4:hasJuryCategory rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Preludes_And_Fugues"/>
+        <untitled-ontology-4:hasMusicalPeriod rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Baroque"/>
+        <untitled-ontology-4:hasDifficultyLevel xml:lang="en">Intermediate</untitled-ontology-4:hasDifficultyLevel>
+        <untitled-ontology-4:hasDuration xml:lang="en">2-3 minutes</untitled-ontology-4:hasDuration>
+        <untitled-ontology-4:hasKey xml:lang="en">C major</untitled-ontology-4:hasKey>
+        <untitled-ontology-4:hasOpusNumber xml:lang="en">BWV 846</untitled-ontology-4:hasOpusNumber>
+        <untitled-ontology-4:hasTitle xml:lang="en">Prelude in C major</untitled-ontology-4:hasTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach_Score -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach_Score">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Score_Records"/>
+        <untitled-ontology-4:representsWork rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach_Fugue_BWV_846"/>
+        <untitled-ontology-4:representsWork rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bach_Prelude_BWV_846"/>
+        <untitled-ontology-4:hasEditionName xml:lang="en">Dover Edition</untitled-ontology-4:hasEditionName>
+        <untitled-ontology-4:hasFormat xml:lang="en">Digital</untitled-ontology-4:hasFormat>
+        <untitled-ontology-4:hasPageCount xml:lang="en">24</untitled-ontology-4:hasPageCount>
+        <untitled-ontology-4:hasPublicationYear xml:lang="en">1995</untitled-ontology-4:hasPublicationYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Baroque -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Baroque">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Period"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bartok -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bartok">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer"/>
+        <untitled-ontology-4:hasBirthYear xml:lang="en">1881</untitled-ontology-4:hasBirthYear>
+        <untitled-ontology-4:hasDeathYear xml:lang="en">1945</untitled-ontology-4:hasDeathYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bartok_Mikrokosmos -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bartok_Mikrokosmos">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern/Contemporary_Piece"/>
+        <untitled-ontology-4:hasComposer rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Bartok"/>
+        <untitled-ontology-4:hasInstrument rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano"/>
+        <untitled-ontology-4:hasJuryCategory rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern/Contemporary_Pieces"/>
+        <untitled-ontology-4:hasMusicalPeriod rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern"/>
+        <untitled-ontology-4:hasCompositionYear xml:lang="en">1926-1939</untitled-ontology-4:hasCompositionYear>
+        <untitled-ontology-4:hasDifficultyLevel xml:lang="en">Varies</untitled-ontology-4:hasDifficultyLevel>
+        <untitled-ontology-4:hasDuration xml:lang="en">Varies</untitled-ontology-4:hasDuration>
+        <untitled-ontology-4:hasKey xml:lang="en">Various</untitled-ontology-4:hasKey>
+        <untitled-ontology-4:hasOpusNumber xml:lang="en">Sz. 107</untitled-ontology-4:hasOpusNumber>
+        <untitled-ontology-4:hasTitle xml:lang="en">Mikrokosmos</untitled-ontology-4:hasTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Beethoven -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Beethoven">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer"/>
+        <untitled-ontology-4:hasBirthYear xml:lang="en">1770</untitled-ontology-4:hasBirthYear>
+        <untitled-ontology-4:hasDeathYear xml:lang="en">1827</untitled-ontology-4:hasDeathYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Beethoven_Pathetique_Sonata -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Beethoven_Pathetique_Sonata">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Sonata"/>
+        <untitled-ontology-4:hasComposer rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Beethoven"/>
+        <untitled-ontology-4:hasInstrument rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano"/>
+        <untitled-ontology-4:hasJuryCategory rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Sonatas"/>
+        <untitled-ontology-4:hasMusicalPeriod rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Classical"/>
+        <untitled-ontology-4:hasCompositionYear xml:lang="en">1798</untitled-ontology-4:hasCompositionYear>
+        <untitled-ontology-4:hasDifficultyLevel xml:lang="en">Advanced</untitled-ontology-4:hasDifficultyLevel>
+        <untitled-ontology-4:hasDuration xml:lang="en">18-22 minutes</untitled-ontology-4:hasDuration>
+        <untitled-ontology-4:hasKey xml:lang="en">C minor</untitled-ontology-4:hasKey>
+        <untitled-ontology-4:hasOpusNumber xml:lang="en">Op. 13</untitled-ontology-4:hasOpusNumber>
+        <untitled-ontology-4:hasTitle xml:lang="en">Piano Sonata No. 8, Pathetique</untitled-ontology-4:hasTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Chopin -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Chopin">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer"/>
+        <untitled-ontology-4:hasBirthYear xml:lang="en">1810</untitled-ontology-4:hasBirthYear>
+        <untitled-ontology-4:hasDeathYear xml:lang="en">1849</untitled-ontology-4:hasDeathYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Chopin_Score -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Chopin_Score">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Score_Records"/>
+        <untitled-ontology-4:representsWork rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Revolutionary_Etude"/>
+        <untitled-ontology-4:hasEditionName xml:lang="en">Alfred Edition</untitled-ontology-4:hasEditionName>
+        <untitled-ontology-4:hasFormat xml:lang="en">Printed</untitled-ontology-4:hasFormat>
+        <untitled-ontology-4:hasPageCount xml:lang="en">12</untitled-ontology-4:hasPageCount>
+        <untitled-ontology-4:hasPublicationYear xml:lang="en">1900</untitled-ontology-4:hasPublicationYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Classical -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Classical">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Period"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Contemporary -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Contemporary">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Period"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Czerny -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Czerny">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer"/>
+        <untitled-ontology-4:hasBirthYear xml:lang="en">1791</untitled-ontology-4:hasBirthYear>
+        <untitled-ontology-4:hasDeathYear xml:lang="en">1857</untitled-ontology-4:hasDeathYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Czerny_Etude_Op_299_No_1 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Czerny_Etude_Op_299_No_1">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Etude"/>
+        <untitled-ontology-4:hasComposer rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Czerny"/>
+        <untitled-ontology-4:hasInstrument rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano"/>
+        <untitled-ontology-4:hasJuryCategory rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Etudes"/>
+        <untitled-ontology-4:hasMusicalPeriod rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Classical"/>
+        <untitled-ontology-4:hasDifficultyLevel xml:lang="en">Intermediate</untitled-ontology-4:hasDifficultyLevel>
+        <untitled-ontology-4:hasDuration xml:lang="en">1-2 minutes</untitled-ontology-4:hasDuration>
+        <untitled-ontology-4:hasOpusNumber xml:lang="en">Op. 299 No. 1</untitled-ontology-4:hasOpusNumber>
+        <untitled-ontology-4:hasTitle xml:lang="en">Czerny Etude</untitled-ontology-4:hasTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Etudes -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Etudes">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Jury_Category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Kabalevsky -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Kabalevsky">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer"/>
+        <untitled-ontology-4:hasBirthYear xml:lang="en">1904</untitled-ontology-4:hasBirthYear>
+        <untitled-ontology-4:hasDeathYear xml:lang="en">1987</untitled-ontology-4:hasDeathYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Kabalevsky_Clowns_Op_39_No_20 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Kabalevsky_Clowns_Op_39_No_20">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern/Contemporary_Piece"/>
+        <untitled-ontology-4:hasComposer rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Kabalevsky"/>
+        <untitled-ontology-4:hasInstrument rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano"/>
+        <untitled-ontology-4:hasJuryCategory rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern/Contemporary_Pieces"/>
+        <untitled-ontology-4:hasMusicalPeriod rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern"/>
+        <untitled-ontology-4:hasDifficultyLevel xml:lang="en">Intermediate</untitled-ontology-4:hasDifficultyLevel>
+        <untitled-ontology-4:hasDuration xml:lang="en">2 minutes</untitled-ontology-4:hasDuration>
+        <untitled-ontology-4:hasOpusNumber xml:lang="en">Op. 39 No. 20</untitled-ontology-4:hasOpusNumber>
+        <untitled-ontology-4:hasTitle xml:lang="en">Clowns</untitled-ontology-4:hasTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Liebestraum_No_3 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Liebestraum_No_3">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic_Piece"/>
+        <untitled-ontology-4:hasComposer rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Liszt"/>
+        <untitled-ontology-4:hasInstrument rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano"/>
+        <untitled-ontology-4:hasJuryCategory rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic_Pieces"/>
+        <untitled-ontology-4:hasMusicalPeriod rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic"/>
+        <untitled-ontology-4:hasCompositionYear xml:lang="en">1850</untitled-ontology-4:hasCompositionYear>
+        <untitled-ontology-4:hasDifficultyLevel xml:lang="en">Advanced</untitled-ontology-4:hasDifficultyLevel>
+        <untitled-ontology-4:hasDuration xml:lang="en">4-5 minutes</untitled-ontology-4:hasDuration>
+        <untitled-ontology-4:hasKey xml:lang="en">A-flat major</untitled-ontology-4:hasKey>
+        <untitled-ontology-4:hasOpusNumber xml:lang="en">S. 541 No. 3</untitled-ontology-4:hasOpusNumber>
+        <untitled-ontology-4:hasTitle xml:lang="en">Liebestraum No. 3</untitled-ontology-4:hasTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Liszt -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Liszt">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer"/>
+        <untitled-ontology-4:hasBirthYear xml:lang="en">1811</untitled-ontology-4:hasBirthYear>
+        <untitled-ontology-4:hasDeathYear xml:lang="en">1886</untitled-ontology-4:hasDeathYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Period"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Mozart -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Mozart">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer"/>
+        <untitled-ontology-4:hasBirthYear xml:lang="en">1756</untitled-ontology-4:hasBirthYear>
+        <untitled-ontology-4:hasDeathYear xml:lang="en">1791</untitled-ontology-4:hasDeathYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Mozart_Score -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Mozart_Score">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Score_Records"/>
+        <untitled-ontology-4:representsWork rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Mozart_Sonata_K545"/>
+        <untitled-ontology-4:hasEditionName xml:lang="en">Henle Urtext</untitled-ontology-4:hasEditionName>
+        <untitled-ontology-4:hasFormat xml:lang="en">Printed</untitled-ontology-4:hasFormat>
+        <untitled-ontology-4:hasPageCount xml:lang="en">12</untitled-ontology-4:hasPageCount>
+        <untitled-ontology-4:hasPublicationYear xml:lang="en">2000</untitled-ontology-4:hasPublicationYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Mozart_Sonata_K545 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Mozart_Sonata_K545">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Sonata"/>
+        <untitled-ontology-4:hasComposer rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Mozart"/>
+        <untitled-ontology-4:hasInstrument rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano"/>
+        <untitled-ontology-4:hasJuryCategory rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Sonatas"/>
+        <untitled-ontology-4:hasMusicalPeriod rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Classical"/>
+        <untitled-ontology-4:hasCompositionYear xml:lang="en">1788</untitled-ontology-4:hasCompositionYear>
+        <untitled-ontology-4:hasDifficultyLevel xml:lang="en">Intermediate</untitled-ontology-4:hasDifficultyLevel>
+        <untitled-ontology-4:hasDuration xml:lang="en">10-15 minutes</untitled-ontology-4:hasDuration>
+        <untitled-ontology-4:hasKey xml:lang="en">C major</untitled-ontology-4:hasKey>
+        <untitled-ontology-4:hasOpusNumber xml:lang="en">K. 545</untitled-ontology-4:hasOpusNumber>
+        <untitled-ontology-4:hasTitle xml:lang="en">Sonata in C major</untitled-ontology-4:hasTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Instrument"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Preludes_And_Fugues -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Preludes_And_Fugues">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Jury_Category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Revolutionary_Etude -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Revolutionary_Etude">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Etude"/>
+        <untitled-ontology-4:hasComposer rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Chopin"/>
+        <untitled-ontology-4:hasInstrument rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano"/>
+        <untitled-ontology-4:hasJuryCategory rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Etudes"/>
+        <untitled-ontology-4:hasMusicalPeriod rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic"/>
+        <untitled-ontology-4:hasCompositionYear xml:lang="en">1831</untitled-ontology-4:hasCompositionYear>
+        <untitled-ontology-4:hasDifficultyLevel xml:lang="en">Advanced</untitled-ontology-4:hasDifficultyLevel>
+        <untitled-ontology-4:hasDuration xml:lang="en">2-3 minutes</untitled-ontology-4:hasDuration>
+        <untitled-ontology-4:hasKey xml:lang="en">C minor</untitled-ontology-4:hasKey>
+        <untitled-ontology-4:hasOpusNumber xml:lang="en">Op. 10 No. 12</untitled-ontology-4:hasOpusNumber>
+        <untitled-ontology-4:hasTitle xml:lang="en">RevolutionaryEtude</untitled-ontology-4:hasTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Musical_Period"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic_Pieces -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic_Pieces">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Jury_Category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Schumann -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Schumann">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Composer"/>
+        <untitled-ontology-4:hasBirthYear xml:lang="en">1810</untitled-ontology-4:hasBirthYear>
+        <untitled-ontology-4:hasDeathYear xml:lang="en">1856</untitled-ontology-4:hasDeathYear>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Sonatas -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Sonatas">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Jury_Category"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Traumerei_Op_15_No_7 -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Traumerei_Op_15_No_7">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic_Piece"/>
+        <untitled-ontology-4:hasComposer rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Schumann"/>
+        <untitled-ontology-4:hasInstrument rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Piano"/>
+        <untitled-ontology-4:hasJuryCategory rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic_Pieces"/>
+        <untitled-ontology-4:hasMusicalPeriod rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Romantic"/>
+        <untitled-ontology-4:hasCompositionYear xml:lang="en">1838</untitled-ontology-4:hasCompositionYear>
+        <untitled-ontology-4:hasDifficultyLevel xml:lang="en">Intermediate</untitled-ontology-4:hasDifficultyLevel>
+        <untitled-ontology-4:hasDuration xml:lang="en">3 minutes</untitled-ontology-4:hasDuration>
+        <untitled-ontology-4:hasKey xml:lang="en">Fmajor</untitled-ontology-4:hasKey>
+        <untitled-ontology-4:hasOpusNumber xml:lang="en">Op. 15 No. 7</untitled-ontology-4:hasOpusNumber>
+        <untitled-ontology-4:hasTitle xml:lang="en">Traumerei</untitled-ontology-4:hasTitle>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern/Contemporary_Pieces -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Modern/Contemporary_Pieces">
+        <rdf:type rdf:resource="http://www.semanticweb.org/danie/ontologies/2026/10/untitled-ontology-4#Jury_Category"/>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
